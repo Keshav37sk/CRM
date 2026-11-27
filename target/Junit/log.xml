@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="350.485" tests="5" skipped="0" failures="0" errors="0">
+<testcase classname="To validate Tasks functionality of FreeCrm application" name="validate Create button functionality in tasks page" time="160.747">
+<system-out><![CDATA[
+Given User is on home page..................................................passed
+When User clicks the login option...........................................passed
+And User enters valid username and password.................................passed
+And Clicks on login option..................................................passed
+Then Login successful.......................................................passed
+When User clicks on tasks option............................................passed
+Then user should navigate to the Tasks page.................................passed
+When user click on create button............................................passed
+Then user should see a form to create a new task............................passed
+]]></system-out>
+</testcase>
+<testcase classname="To validate Tasks functionality of FreeCrm application" name="User creates a new task" time="82.752">
+<system-out><![CDATA[
+Given User is on home page..................................................passed
+When User clicks the login option...........................................passed
+And User enters valid username and password.................................passed
+And Clicks on login option..................................................passed
+Then Login successful.......................................................passed
+When User clicks on tasks option............................................passed
+Then user should navigate to the Tasks page.................................passed
+When user click on the Create Task button...................................passed
+Then user should see the Create new Task form...............................passed
+And user fill the task details from Excel file..............................passed
+And user select the due date and close date from the date picker............passed
+And user click the Save button..............................................passed
+Then the new task should be created successfully............................passed
+]]></system-out>
+</testcase>
+<testcase classname="To validate Tasks functionality of FreeCrm application" name="View task details" time="40.917">
+<system-out><![CDATA[
+Given User is on home page..................................................passed
+When User clicks the login option...........................................passed
+And User enters valid username and password.................................passed
+And Clicks on login option..................................................passed
+Then Login successful.......................................................passed
+When User clicks on tasks option............................................passed
+Then user should navigate to the Tasks page.................................passed
+When user click on the eye icon of newly created task.......................passed
+Then user should see the task details page..................................passed
+]]></system-out>
+</testcase>
+<testcase classname="To validate Tasks functionality of FreeCrm application" name="Edit the task details and make it private" time="32.751">
+<system-out><![CDATA[
+Given User is on home page..................................................passed
+When User clicks the login option...........................................passed
+And User enters valid username and password.................................passed
+And Clicks on login option..................................................passed
+Then Login successful.......................................................passed
+When User clicks on tasks option............................................passed
+Then user should navigate to the Tasks page.................................passed
+When user click on the Edit icon of newly created task......................passed
+Then user should navigate to edit task page.................................passed
+And user click on Accecss button and make it private........................passed
+And user select allowed access..............................................passed
+And user click on save button...............................................passed
+Then the user should see the Edited task details page.......................passed
+]]></system-out>
+</testcase>
+<testcase classname="To validate Tasks functionality of FreeCrm application" name="Delete the newly created task" time="32.895">
+<system-out><![CDATA[
+Given User is on home page..................................................passed
+When User clicks the login option...........................................passed
+And User enters valid username and password.................................passed
+And Clicks on login option..................................................passed
+Then Login successful.......................................................passed
+When User clicks on tasks option............................................passed
+Then user should navigate to the Tasks page.................................passed
+When user click on delete icon of newly created task........................passed
+Then user get Pop-up message of Confirm Deletion............................passed
+And user click on delete button.............................................passed
+Then task should be delete..................................................passed
+]]></system-out>
+</testcase>
+</testsuite>
